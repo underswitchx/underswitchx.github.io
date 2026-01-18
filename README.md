@@ -28,7 +28,8 @@ For any inquiries or further information, you can reach out to Donald Filimon th
 - **Email**: [cbkshadow@gmail.com](mailto:cbkshadow@gmail.com)
 - **Phone**: (813) 203-0312
 - **LinkedIn**: [linkedin.com/in/donaldfilimon](https://linkedin.com/in/donaldfilimon)
-- **GitHub**: [github.com/underswitchx](https://github.com/underswitchx)
+- **GitHub**: [github.com/donaldfilimon](https://github.com/donaldfilimon)
+- **Alt GitHub**: [github.com/underswitchx](https://github.com/underswitchx)
 
 ## License
 
